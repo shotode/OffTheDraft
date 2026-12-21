@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Draft Night</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Rajdhani:wght@600;700&family=Anton&family=Space+Grotesk:wght@500;700&family=Playfair+Display:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="titleblock"><h1 id="title">Draft Night</h1><span class="pill" id="status"><i></i><span id="statusText">Setup</span></span></div>
+    <nav class="tabs" aria-label="Views">
+      <button type="button" data-view="audience">Drafting</button>
+      <button type="button" data-view="captain">Captain</button>
+      <button type="button" data-view="bracket">Bracket</button>
+      <button type="button" data-view="admin" id="adminTab">Moderator</button>
+    </nav>
+    <div class="hdrinfo" id="hdrInfo"><span id="hdrTime"></span><i class="sep"></i><span id="hdrGame" class="hg"></span><i class="sep" id="hdrGameSep"></i><button type="button" class="rules" id="rulesBtn">Rules</button><span class="hdrmod" id="hdrMod" hidden></span></div>
+    <div class="hdrcap" id="hdrCap" hidden></div>
+    <button type="button" class="gear" id="gear" aria-label="Moderator" title="Moderator" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+  </header>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="ann"></div>
+
+  <section id="v-audience" hidden></section>
+  <section id="v-captain" hidden></section>
+  <section id="v-bracket" hidden></section>
+  <section id="v-admin" hidden></section>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="backend.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
