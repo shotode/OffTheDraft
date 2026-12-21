@@ -1,10 +1,10 @@
 /* Paste your Firebase web app config here (Project settings > Your apps > Config).
    These values are not secrets. They only identify your project. */
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyAmecubWZebYylIwITAN5tCVxp01VMY6AU",
-  authDomain: "draft-project-f7942.firebaseapp.com",
-  projectId: "draft-project-f7942",
-  storageBucket: "draft-project-f7942.firebasestorage.app",
-  messagingSenderId: "516774142083",
-  appId: "1:516774142083:web:e1898a9ae82abeb42ebbb6"
+  apiKey: "AIzaSyB8OgIicj393P4UhYSGQ5DF-agRJgHglBI",
+  authDomain: "offthedraft-a7db2.firebaseapp.com",
+  projectId: "offthedraft-a7db2",
+  storageBucket: "offthedraft-a7db2.firebasestorage.app",
+  messagingSenderId: "1087480117547",
+  appId: "1:1087480117547:web:4bfd52873508dff4c4ed6e"
 };
